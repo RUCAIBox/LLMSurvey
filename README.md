@@ -608,6 +608,7 @@ Please click [here](Experiments/README.md) to view more detailed information.
 5. <u>Colossal-AI</u>: **"Colossal-AI: A Unified Deep Learning System For Large-Scale Parallel Training"**. *Zhengda Bian et al.* arXiv 2021. [[Paper](http://arxiv.org/abs/2110.14883v2)] [[Source](https://github.com/hpcaitech/ColossalAI)]
 6. <u>BMTrain</u>: [[Source](https://github.com/OpenBMB/BMTrain)]
 7. <u>FastMoE</u>: **"FastMoE: A Fast Mixture-of-Expert Training System"**.  *Jiaao He et al.* arXiv 2021. [[Paper](https://arxiv.org/abs/2103.13262)] [[Source](https://github.com/laekov/fastmoe)]
+8. [arXiv Preprints Research MCP](https://www.mcpstamp.com/free-servers/arxiv-preprints-research-mcp/) - Public MCP server for searching arXiv LLM preprints, retrieving abstracts, and tracking recent cs.CL and cs.AI papers.
 
 #### Deep Learning Frameworks
 
